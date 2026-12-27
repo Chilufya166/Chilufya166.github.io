@@ -4,152 +4,247 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Chilufya Musonda | Pharaoh</title>
+  <title>Chilufya Musonda (Pharaoh) | Personal Portfolio</title>
 
-  <meta name="description" content="The personal website of Chilufya Musonda (Pharaoh), exploring technology, computer science, data science and entrepreneurship.">
+  <meta name="description"
+    content="The personal portfolio of Chilufya Musonda (Pharaoh), a computer and data science student exploring technology, software development and entrepreneurship.">
 
   <meta name="author" content="Chilufya Musonda">
-
   <meta name="theme-color" content="#0b0b0b">
 
+  <meta property="og:title" content="Chilufya Musonda | Pharaoh">
+  <meta property="og:description"
+    content="Technology, data and the journey of building something meaningful.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chilufya166.github.io/">
+
   <style>
+    :root {
+      --background: #0b0b0b;
+      --surface: #121212;
+      --gold: #d4af65;
+      --white: #eee9df;
+      --muted: #aaa49a;
+      --border: #30291e;
+    }
+
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+      scroll-behavior: smooth;
     }
 
     body {
-      background: #0b0b0b;
-      color: #eee9df;
+      background: var(--background);
+      color: var(--white);
       font-family: Georgia, serif;
       line-height: 1.7;
     }
 
+    a {
+      color: inherit;
+    }
+
     header {
-      padding: 25px 9%;
+      padding: 22px 9%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid #292319;
+      border-bottom: 1px solid var(--border);
     }
 
     .logo {
-      color: #d4af65;
-      font-size: 25px;
+      color: var(--gold);
+      font-size: 24px;
       letter-spacing: 4px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
     }
 
     nav a {
-      color: #eee9df;
       text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
+      font-size: 13px;
+      color: var(--muted);
     }
 
     nav a:hover {
-      color: #d4af65;
+      color: var(--gold);
     }
 
     .hero {
-      min-height: 75vh;
+      min-height: 78vh;
       padding: 100px 12%;
       display: flex;
       flex-direction: column;
       justify-content: center;
+      background:
+        radial-gradient(ellipse at 85% 40%,
+        #332716 0%, transparent 45%);
     }
 
     .eyebrow {
-      color: #d4af65;
+      color: var(--gold);
       letter-spacing: 4px;
       font-size: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
     h1 {
-      font-size: clamp(42px, 7vw, 76px);
-      line-height: 1.15;
-      margin-bottom: 20px;
+      font-size: clamp(48px, 8vw, 88px);
+      line-height: 1.1;
+      margin-bottom: 25px;
     }
 
     h1 span {
-      color: #d4af65;
+      color: var(--gold);
     }
 
-    .intro {
+    .hero p {
       max-width: 620px;
-      color: #aaa49a;
+      color: var(--muted);
       font-size: 18px;
-      margin-bottom: 30px;
+      margin-bottom: 32px;
     }
 
     .button {
       display: inline-block;
       width: fit-content;
-      border: 1px solid #d4af65;
-      color: #d4af65;
-      padding: 10px 25px;
+      padding: 11px 25px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
       text-decoration: none;
+      transition: 0.3s;
     }
 
     .button:hover {
-      background: #d4af65;
+      background: var(--gold);
       color: #0b0b0b;
     }
 
     section {
-      padding: 65px 12%;
-      border-top: 1px solid #292319;
+      padding: 85px 12%;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 11px;
+      margin-bottom: 10px;
     }
 
     h2 {
-      color: #d4af65;
-      font-size: 30px;
-      margin-bottom: 20px;
+      font-size: 34px;
+      margin-bottom: 25px;
     }
 
-    section p {
-      max-width: 700px;
-      color: #aaa49a;
+    .description {
+      color: var(--muted);
+      max-width: 720px;
     }
 
-    .interests {
-      margin-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
+    .project-grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 35px;
     }
 
-    .interests span {
-      border: 1px solid #49402e;
-      padding: 8px 16px;
-      color: #d4af65;
+    .project {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 28px;
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .project h3 {
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      color: var(--muted);
       font-size: 14px;
     }
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #777;
+    .status {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .skills span {
+      border: 1px solid var(--border);
+      padding: 9px 17px;
+      color: var(--gold);
       font-size: 13px;
     }
 
-    @media (max-width: 600px) {
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 35px;
+      margin-top: 25px;
+    }
+
+    .contact-box a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 30px 12%;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      color: #777;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
       header {
         flex-direction: column;
-        gap: 15px;
+        gap: 18px;
       }
 
-      nav a {
-        margin: 0 8px;
+      nav {
+        justify-content: center;
+        gap: 14px;
       }
 
       .hero {
-        padding: 80px 8%;
+        padding: 85px 8%;
       }
 
       section {
-        padding: 55px 8%;
+        padding: 65px 8%;
+      }
+
+      footer {
+        padding: 25px 8%;
       }
     }
   </style>
@@ -162,70 +257,135 @@
 
     <nav>
       <a href="#about">About</a>
-      <a href="#interests">Interests</a>
-      <a href="#contact">Contact</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Connect</a>
     </nav>
   </header>
 
   <main>
+
     <div class="hero">
-      <div class="eyebrow">WELCOME TO MY WORLD</div>
+      <div class="eyebrow">CHILUFYA MUSONDA · PHARAOH</div>
 
       <h1>
-        Chilufya<br>
-        <span>Musonda.</span>
+        Building<br>
+        <span>Tomorrow.</span>
       </h1>
 
-      <p class="intro">
-        A computer and data science student with an interest
-        in technology, innovation and entrepreneurship.
-        Learning, building and exploring what is possible.
+      <p>
+        A computer and data science student interested in
+        technology, problem-solving and entrepreneurship.
+        Exploring ideas, developing skills and building
+        meaningful things along the way.
       </p>
 
-      <a href="#about" class="button">Discover my journey</a>
+      <a href="#about" class="button">
+        Explore my journey →
+      </a>
     </div>
 
     <section id="about">
+      <div class="section-label">01 / INTRODUCTION</div>
       <h2>About Me</h2>
 
-      <p>
-        I'm Chilufya Musonda, also known as Pharaoh.
-        I'm interested in understanding technology and
-        using knowledge to build meaningful things.
-        My journey is centred around continuous learning,
-        curiosity and personal growth.
+      <p class="description">
+        My name is Chilufya Musonda, also known as Pharaoh.
+        I'm studying computer and data science, with a
+        growing interest in software development,
+        technology and the possibilities of data.
+
+        <br><br>
+
+        I believe in continuous learning, curiosity and
+        the ability to turn knowledge into something
+        useful. This website documents my journey,
+        projects and development.
       </p>
     </section>
 
-    <section id="interests">
-      <h2>Areas of Interest</h2>
+    <section id="projects">
+      <div class="section-label">02 / SELECTED WORK</div>
+      <h2>My Projects</h2>
 
-      <p>
-        The fields I'm currently exploring and developing
-        my knowledge in.
+      <p class="description">
+        Ideas and projects through which I explore
+        technology and develop practical skills.
       </p>
 
-      <div class="interests">
-        <span>Computer Science</span>
-        <span>Data Science</span>
+      <div class="project-grid">
+
+        <div class="project">
+          <h3>Prime Season Analyzer</h3>
+
+          <p>
+            A football analytics project exploring
+            player statistics, season comparisons
+            and performance data.
+          </p>
+
+          <span class="status">IN DEVELOPMENT</span>
+        </div>
+
+        <div class="project">
+          <h3>Future Projects</h3>
+
+          <p>
+            A space for future experiments,
+            software projects and ideas worth building.
+          </p>
+
+          <span class="status">COMING SOON</span>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-label">03 / DEVELOPMENT</div>
+      <h2>Areas of Interest</h2>
+
+      <p class="description">
+        Technologies and disciplines I'm exploring
+        throughout my learning journey.
+      </p>
+
+      <div class="skills">
         <span>Python</span>
         <span>SQL</span>
+        <span>Data Science</span>
+        <span>Computer Science</span>
         <span>Software Development</span>
+        <span>Football Analytics</span>
         <span>Entrepreneurship</span>
       </div>
     </section>
 
     <section id="contact">
+      <div class="section-label">04 / CONNECTION</div>
       <h2>Find Me Online</h2>
 
-      <p>
-        Connect with me and follow my learning journey.
+      <p class="description">
+        Interested in technology, ideas and meaningful
+        collaborations? Find me on GitHub.
       </p>
+
+      <div class="contact-box">
+        <p>
+          GitHub:
+          <a href="https://github.com/Chilufya166"
+             target="_blank" rel="noopener noreferrer">
+            @Chilufya166 ↗
+          </a>
+        </p>
+      </div>
     </section>
+
   </main>
 
   <footer>
-    © 2026 Chilufya Musonda. All rights reserved.
+    <span>© 2026 Chilufya Musonda</span>
+    <span>Designed with purpose. Built with curiosity.</span>
   </footer>
 
 </body>
